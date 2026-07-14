@@ -1,0 +1,14 @@
+:root {
+  --display: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  font-family: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  color: #a39daa;
+  background: #0d0b10;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+html { background: #0d0b10; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse 75% 55% at 20% -10%, rgba(93,54,151,.19), transparent 65%), #0d0b10; }
+body::before { content: ''; position: fixed; inset: 0; pointer-events: none; opacity: .18; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E"); }
+button, a { -webkit-tap-highlight-color: transparent; }

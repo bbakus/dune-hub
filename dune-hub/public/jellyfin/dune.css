@@ -1,0 +1,45 @@
+/*
+ * Dune Hub's local Jellyfin theme entry point.
+ * Add this single line in Dashboard > General > Custom CSS:
+ * @import url('http://ix.local:6969/jellyfin/dune.css');
+ */
+@import url('/jellyfin/abyss.css');
+
+:root {
+  --abyss-accent: 159, 120, 238;
+  --abyss-radius: 16px;
+  --abyss-indicator: 70, 53, 94;
+  --abyss-glass-tint: 20, 17, 25;
+}
+
+body,
+.backgroundContainer,
+.skinHeader,
+.mainDrawer {
+  background-color: #0d0b10 !important;
+}
+
+.backgroundContainer {
+  background-image:
+    radial-gradient(ellipse 70% 45% at 16% -8%, rgba(112, 67, 180, .22), transparent 65%) !important;
+}
+
+.cardBox,
+.dialog,
+.toast,
+.mainDrawer {
+  border-color: rgba(159, 120, 238, .18) !important;
+}
+
+:focus-visible,
+.card:focus-visible .cardBox {
+  outline: 3px solid rgba(159, 120, 238, .75) !important;
+  outline-offset: 3px !important;
+}
+
+.button-submit,
+.raised.emby-button,
+.fab,
+.playstatebutton-icon-played {
+  background-color: rgb(126, 82, 211) !important;
+}
